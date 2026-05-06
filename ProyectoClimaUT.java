@@ -5,7 +5,6 @@ class ProyectoClimaUT {
 
     @Test
     void testCiudadValida() {
-        // Prueba que una ciudad real devuelva un mensaje de ÉXITO
         try {
             String resultado = ProyectoClima.llamarAPI("Santo Domingo");
             assertTrue(resultado.contains("ÉXITO"), "Deberia retornar exito para Santo Domingo");
@@ -16,7 +15,6 @@ class ProyectoClimaUT {
 
     @Test
     void testCiudadInexistente() {
-        // Prueba que una ciudad falsa devuelva el error 404 
         try {
             String resultado = ProyectoClima.llamarAPI("CiudadImaginaria");
             assertTrue(resultado.contains("404"), "Deberia retornar error 404");
